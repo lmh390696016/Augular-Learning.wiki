@@ -3,12 +3,4 @@
 * 每个接口都有唯一的一个钩子方法，他们的名字是由接口名再加上ng前缀构成的，比如OnInit接口的钩子方法叫做ngOnInit.
 
 ## 生命周期钩子分类
-* 指令与组件共有的钩子
- ** ngOnChanges
- ** ngOnInit
- ** ngDoCheck
- ** ngOnDestory
-* 组件特有的钩子
- ** ngAfterContentInit
- ** n
 
